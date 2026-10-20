@@ -1,0 +1,16 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.pointcloud.rc2"
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.pointcloud.rc2"
+        minSdk 26
+        targetSdk 34
+        versionCode 18
+        versionName "rc2-touchfix16"
+    }
+}

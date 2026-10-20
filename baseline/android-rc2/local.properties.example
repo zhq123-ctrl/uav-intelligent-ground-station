@@ -1,0 +1,4 @@
+## Copy this file to local.properties after Android Studio installs the SDK.
+## Update the path if your Android SDK is installed somewhere else.
+sdk.dir=C\:\\Users\\admin\\AppData\\Local\\Android\\Sdk
+
